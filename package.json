@@ -1,0 +1,57 @@
+{
+  "name": "scenario-fetch",
+  "version": "0.2.0",
+  "description": "Explicit fetch scenarios for testing loading, empty, error and offline UI states.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "examples/",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm run check",
+    "test:types": "tsc -p tsconfig.json",
+    "check": "npm test && npm run test:types"
+  },
+  "license": "MIT",
+  "keywords": [
+    "fetch",
+    "mock",
+    "api",
+    "testing",
+    "scenarios",
+    "offline",
+    "frontend"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MSHLIKHON/scenario-fetch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MSHLIKHON/scenario-fetch/issues"
+  },
+  "homepage": "https://github.com/MSHLIKHON/scenario-fetch#readme"
+}
