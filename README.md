@@ -3,6 +3,8 @@
 A small `fetch` wrapper for exercising UI states, with no runtime dependencies.
 Version 0.2.0. Package name: `scenario-fetch`.
 
+[Try the live playground](https://mshlikhon.github.io/scenario-fetch/) · [Report a bug](https://github.com/MSHLIKHON/scenario-fetch/issues)
+
 ## Quick start
 
 ```sh
