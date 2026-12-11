@@ -16,8 +16,9 @@
     "index.d.ts",
     "README.md",
     "LICENSE",
-    "examples/",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "examples/retry.js",
+    "examples/presets.js"
   ],
   "sideEffects": false,
   "engines": {

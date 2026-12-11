@@ -49,6 +49,12 @@ request aborted while waiting does. `set` replaces a sequence with one response.
 rewinds counters, clears history and restarts request IDs. Changes affect future requests; in-flight requests keep their
 selected scenario. Independent clients never share state.
 
+## React integration
+
+[Runnable React example](examples/react/) includes scenario switching, retry,
+request cancellation and stale-response protection with React Strict Mode.
+The example has its own dependencies and does not add React to the library.
+
 ## Named presets
 
 ```js

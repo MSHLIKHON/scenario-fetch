@@ -14,3 +14,17 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run check
       - run: npm pack --dry-run
+
+  react-example:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+        working-directory: examples/react
+      - run: npm test
+        working-directory: examples/react
+      - run: npm run build
+        working-directory: examples/react
